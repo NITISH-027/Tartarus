@@ -1,0 +1,6 @@
+{
+  "technique": "lsb",
+  "tool": "pillow",
+  "password": null,
+  "flag": "TARTARUS{sunset_in_the_lowest_bit}"
+}
